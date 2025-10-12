@@ -9,6 +9,7 @@ import cv2
 import filtro as filtro
 import ult as ult
 
+# conversao de canal de cor
 def bgr_to_rgb(img_bgr: np.ndarray) -> np.ndarray:
     if img_bgr is None:
         return None
