@@ -60,8 +60,8 @@ A interface gráfica é dividida em abas para facilitar o acesso às diferentes 
 1. **Pré-requisitos:**  
    * Certifique-se de ter o [Python 3](https://www.python.org/downloads/) instalado.  
 2. **Clone o repositório (opcional):**  
-   git clone \[URL-DO-SEU-REPOSITORIO\]  
-   cd \[NOME-DO-REPOSITORIO\]
+   git clone https://github.com/Vsmendz/simply_photo.git 
+   cd \simply_photo
 
 3. Instale as dependências:  
    Abra o terminal ou prompt de comando e execute o seguinte comando para instalar as bibliotecas necessárias:  
